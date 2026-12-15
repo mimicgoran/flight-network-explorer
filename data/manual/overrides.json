@@ -1,0 +1,23 @@
+{
+  "_comment": "Ručne odluke o linijama. Svaka odluka mora imati izvor (source_url). action: exclude; both_directions: true izostavlja i povratni smer.",
+  "routes": [
+    {
+      "origin": "BEG",
+      "destination": "FDH",
+      "action": "exclude",
+      "reason": "Linija prestaje 24. 10. 2026 prema Wikipediji; u Wizz snimku nema datuma u prodaji (1900-01-01).",
+      "source_url": "https://en.wikipedia.org/wiki/Beograd_Airport",
+      "checked_at": "2026-12-14",
+      "both_directions": true
+    }
+  ],
+  "airports": [
+    {
+      "code": "ALY",
+      "ourairports_iata": "HBE",
+      "reason": "Wizz koristi kod ALY za Aleksandriju, a koordinate u snimku (30.918, 29.696) odgovaraju aerodromu Borg El Arab, koji je u OurAirports pod IATA HBE (HEBA).",
+      "source_url": "https://ourairports.com/airports/HEBA/",
+      "checked_at": "2026-12-14"
+    }
+  ]
+}

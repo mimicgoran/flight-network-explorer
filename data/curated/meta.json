@@ -1,0 +1,34 @@
+{
+ "airline": "Wizz Air",
+ "snapshot_date": "2026-12-14",
+ "built_at": "2026-12-14",
+ "airport_count": 191,
+ "route_count": 2598,
+ "origins": [
+  "BEG",
+  "INI"
+ ],
+ "sources": [
+  {
+   "name": "Wizz Air mapa mreže (snimak)",
+   "url": "https://be.wizzair.com/29.31.1/Api/asset/map?languageCode=en-gb&withConnections=true",
+   "note": "Snimak u jednom trenutku, nije proveren red letenja."
+  },
+  {
+   "name": "OurAirports",
+   "url": "https://ourairports.com/data/",
+   "license": "Public Domain"
+  },
+  {
+   "name": "airportsdata",
+   "url": "https://pypi.org/project/airportsdata/",
+   "license": "MIT"
+  }
+ ],
+ "status_values": {
+  "scheduled": "Ima sledeći datum leta u snimku",
+  "new": "Wizz Air je označio liniju kao novu",
+  "no_dates_on_sale": "U snimku nema datuma u prodaji (npr. sezonska linija van sezone)"
+ },
+ "disclaimer": "Linije prikazuju topološku povezanost, ne stvarne putanje aviona niti izvodljivost presedanja. Podaci mogu biti nepotpuni ili zastareli."
+}

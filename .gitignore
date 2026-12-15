@@ -1,0 +1,18 @@
+# sirovi ulazni podaci se ne objavljuju
+data/raw/
+wizzair_network*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node (za kasnije faze)
+node_modules/
+dist/
+.env
+.env.*
+
+# generisano iz data/curated (npm run sync-data)
+web/public/data/
